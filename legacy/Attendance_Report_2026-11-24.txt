@@ -1,0 +1,6 @@
+=== Attendance Report (2026-11-24) ===
+CS01 - Aarav Sharma | 10/11 (90.9%)
+CS02 - Diya Patel | 6/11 (54.5%)
+CS03 - Rohan Verma | 9/11 (81.8%)
+CS04 - Sneha Kulkarni | 5/11 (45.5%)
+CS05 - Vikram Joshi | 11/11 (100.0%)

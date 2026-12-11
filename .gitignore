@@ -1,0 +1,22 @@
+﻿# Compiled Java classes and archives
+*.class
+*.war
+*.jar
+*.ear
+
+# Build and distribution folders
+dist/
+build/
+out/
+target/
+
+# Local database files (if generated locally)
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
